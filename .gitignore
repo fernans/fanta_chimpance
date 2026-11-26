@@ -1,0 +1,21 @@
+dev/media/wetransfer-2071e8.zip
+rendersFinales2/wetransfer-2071e8.zip
+guion/Fanta_Zero_Demo_Intro_y_Mono.mov
+dev/CertDeveloper.p12
+dev/FantaTodos.mobileprovision
+dev/FantaTestiPadt27.mobileprovision
+dev/._FantaTestiPadt27.mobileprovision
+dev/fanta.app/META-INF/signatures.xml
+dev/fanta.ipa
+dev/test.ipa
+docs/UDID_test.txt
+docs/UDID_todos.txt
+Copia de */
+Backup_old/
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*.tmp
+*.swp
+*~
